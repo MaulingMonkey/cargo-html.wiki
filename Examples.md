@@ -1,5 +1,6 @@
 # rust-mini-games
 
+* as mentioned on HN: https://news.ycombinator.com/item?id=26089539
 * upstream: https://github.com/Syn-Nine/rust-mini-games
 * patches:  https://github.com/MaulingMonkey/rust-mini-games
 
