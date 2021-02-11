@@ -11,3 +11,20 @@
 | [lord](https://maulingmonkey.com/rust-mini-games/lord.html)       | [#7](https://github.com/MaulingMonkey/cargo-html/issues/7) Colors not supported (some terminal escape garbage)
 | [rps](https://maulingmonkey.com/rust-mini-games/rps.html)
 | [tictactoe](https://maulingmonkey.com/rust-mini-games/tictactoe.html)
+
+To reproduce the `gh-pages` branch yourself from scratch:
+```sh
+# init
+cargo install cargo-html
+git clone --branch cargo-html-demo https://github.com/MaulingMonkey/rust-mini-games
+cd rust-mini-games
+
+# build
+cargo html --release
+robocopy /S target/wasm32-wasi/release . *.html
+
+# create branch
+git checkout -b gh-pages
+git add -A .
+git commit -m "Updated examples"
+```
