@@ -13,6 +13,11 @@
 * [compiler/rustc_codegen_ssa/src/back/linker.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/compiler/rustc_codegen_ssa/src/back/linker.rs)
 * [library/std/src/sys/wasm/alloc.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/library/std/src/sys/wasm/alloc.rs)
 
+# WASM exports of note
+
+* `__data_end`
+* `__heap_base` (could this be modified at runtime before calling into wasm?)
+
 # Command line options for `wasm-ld`
 
 * `--global-base=<value>` is of particular note for memory model (ab)use
