@@ -24,6 +24,7 @@
 * [Rust 🦀 and WebAssembly 🕸](https://rustwasm.github.io/docs/book/)
 * [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen)
     * [asyncify](https://kripken.github.io/blog/wasm/2019/07/16/asyncify.html)
+    * [src/passes/Asyncify.cpp](https://github.com/WebAssembly/binaryen/blob/6371cf63687c3f638b599e086ca668c04a26cbbb/src/passes/Asyncify.cpp#L17)
 * [cargo-wasi/wasm-opt](https://bytecodealliance.github.io/cargo-wasi/wasm-opt.html)
 * [rustwasm/boook/game-of-life/code-size](https://rustwasm.github.io/book/game-of-life/code-size.html)
 * [(rustwasm) Memory Model in WebAssembly](https://sendilkumarn.com/blog/rustwasm-memory-model/)
@@ -35,6 +36,8 @@
 Other projects / semi-unrelated:
 
 * [assemblyscript.org/memory](https://www.assemblyscript.org/memory.html#importing-memory)
+* [wasi-fs-access](https://github.com/GoogleChromeLabs/wasi-fs-access)
+* [WebAssembly shell](https://rreverser.com/webassembly-shell-with-a-real-filesystem-access-in-a-browser/)
 
 # Memory Models
 
