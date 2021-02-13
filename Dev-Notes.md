@@ -6,6 +6,7 @@
 
 * `%USERPROFILE%\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\bin\rust-lld.exe`
 * `%LOCALAPPDATA%\.wasm-pack\wasm-opt-171374efd61df962\wasm-opt.exe`
+* `%LOCALAPPDATA%\.wasm-pack\wasm-bindgen-*\wasm-bindgen[-test-runner].exe`
 
 # rust-lang/rust
 
@@ -24,6 +25,11 @@
     * [asyncify](https://kripken.github.io/blog/wasm/2019/07/16/asyncify.html)
 * [cargo-wasi/wasm-opt](https://bytecodealliance.github.io/cargo-wasi/wasm-opt.html)
 * [rustwasm/boook/game-of-life/code-size](https://rustwasm.github.io/book/game-of-life/code-size.html)
+* [(rustwasm) Memory Model in WebAssembly](https://sendilkumarn.com/blog/rustwasm-memory-model/)
+
+Other projects / semi-unrelated:
+
+* [assemblyscript.org/memory](https://www.assemblyscript.org/memory.html#importing-memory)
 
 # Command line options for `wasm-ld`
 
