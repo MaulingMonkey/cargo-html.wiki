@@ -29,6 +29,8 @@
 * [(rustwasm) Memory Model in WebAssembly](https://sendilkumarn.com/blog/rustwasm-memory-model/)
 * [rustwasm/team#81](https://github.com/rustwasm/team/issues/81) What should the memory layout look like for wasm modules?
 * [Multithreading Rust and Wasm](https://rustwasm.github.io/2018/10/24/multithreading-rust-and-wasm.html)
+* [rust-lang/rust#79997](https://github.com/rust-lang/rust/pull/79997) Add a -Zwasi-exec-model codegen option for emitting WASI reactors
+* [WebAssembly Linear Memory](https://wasmbyexample.dev/examples/webassembly-linear-memory/webassembly-linear-memory.rust.en-us.html)
 
 Other projects / semi-unrelated:
 
