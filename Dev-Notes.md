@@ -17,6 +17,7 @@
 
 * `--global-base=<value>` is of particular note for memory model (ab)use
 
+```
 --allow-undefined-file=<value>
                         Allow symbols listed in <file> to be undefined in linked binary
 --allow-undefined      Allow undefined symbols in linked binary
