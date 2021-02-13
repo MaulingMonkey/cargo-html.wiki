@@ -1,0 +1,103 @@
+# Footguns
+
+* `curl-sys` (and thus `wasm-pack`) doesn't like `target-feature=+crt-static` (will fail to link malloc etc.)
+
+# Local Paths
+
+* `%USERPROFILE%\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\bin\rust-lld.exe`
+* `%LOCALAPPDATA%\.wasm-pack\wasm-opt-171374efd61df962\wasm-opt.exe`
+
+# rust-lang/rust
+
+* [compiler/rustc_target/src/spec/wasm32_base.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/compiler/rustc_target/src/spec/wasm32_base.rs)
+* [compiler/rustc_codegen_ssa/src/back/linker.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/compiler/rustc_codegen_ssa/src/back/linker.rs)
+* [library/std/src/sys/wasm/alloc.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/library/std/src/sys/wasm/alloc.rs)
+
+# Command line options for `wasm-ld`
+
+* `--global-base=<value>` is of particular note for memory model (ab)use
+
+```
+          OPTIONS:
+            --allow-undefined-file=<value>
+                                   Allow symbols listed in <file> to be undefined in linked binary
+            --allow-undefined      Allow undefined symbols in linked binary
+            --check-features       Check feature compatibility of linked objects (default)
+            --color-diagnostics=<value>
+                                   Use colors in diagnostics; one of 'always', 'never', 'auto'
+            --color-diagnostics    Use colors in diagnostics
+            --compress-relocations Compress the relocation targets in the code section.
+            --demangle             Demangle symbol names
+            --emit-relocs          Generate relocations in output
+            --entry <entry>        Name of entry point symbol
+            --error-limit=<value>  Maximum number of errors to emit before stopping (0 = no limit)
+            --experimental-pic     Enable Experimental PIC
+            --export-all           Export all symbols (normally combined with --no-gc-sections)
+            --export-dynamic       Put symbols in the dynamic symbol table
+            --export-table         Export function table to the environment
+            --export=<value>       Force a symbol to be exported
+            -E                     Alias for --export-dynamic
+            --fatal-warnings       Treat warnings as errors
+            --features=<value>     Comma-separated used features, inferred from input objects by default.
+            --gc-sections          Enable garbage collection of unused sections
+            --global-base=<value>  Where to start to place global data
+            --growable-table       Remove maximum size from function table, allowing table to grow
+            --help                 Print option help
+            --import-memory        Import memory from the environment
+            --import-table         Import function table from the environment
+            --initial-memory=<value>
+                                   Initial size of the linear memory
+            --lto-O<opt-level>     Optimization level for LTO
+            --lto-partitions=<value>
+                                   Number of LTO codegen partitions
+            -L <dir>               Add a directory to the library search path
+            -l <libName>           Root name of library to use
+            --max-memory=<value>   Maximum size of the linear memory
+            --merge-data-segments  Enable merging data segments
+            --mllvm <value>        Options to pass to LLVM
+            -m <value>             Set target emulation
+            --no-check-features    Ignore feature compatibility of linked objects
+            --no-color-diagnostics Do not use colors in diagnostics
+            --no-demangle          Do not demangle symbol names
+            --no-entry             Do not output any entry point
+            --no-export-dynamic    Do not put symbols in the dynamic symbol table (default)
+            --no-gc-sections       Disable garbage collection of unused sections
+            --no-merge-data-segments
+                                   Disable merging data segments
+            --no-pie               Do not create a position independent executable (default)
+            --no-print-gc-sections Do not list removed unused sections
+            --no-whole-archive     Do not force load of all members in a static library (default)
+            -O <value>             Optimize output file size
+            -o <path>              Path to file to write output
+            --pie                  Create a position independent executable
+            --print-gc-sections    List removed unused sections
+            --relocatable          Create relocatable object file
+            --reproduce=<value>    Dump linker invocation and input files for debugging
+            --rsp-quoting=[posix,windows]
+                                   Quoting style for response files
+            --shared-memory        Use shared linear memory
+            --shared               Build a shared object
+            --stack-first          Place stack at start of linear memory rather than after data
+            --strip-all            Strip all symbols
+            --strip-debug          Strip debugging information
+            -S                     Alias for --strip-debug
+            -s                     Alias for --strip-all
+            --thinlto-cache-dir=<value>
+                                   Path to ThinLTO cached object file directory
+            --thinlto-cache-policy=<value>
+                                   Pruning policy for the ThinLTO cache
+            --thinlto-jobs=<value> Number of ThinLTO jobs. Default to --threads=
+            --threads=<value>      Number of threads. '1' disables multi-threading. By default all available hardware threads are used
+            --trace-symbol=<value> Trace references to symbols
+            --trace                Print the names of the input files
+            -t                     Alias for --trace
+            --undefined=<value>    Force undefined symbol during linking
+            --verbose              Verbose mode
+            --version              Display the version number and exit
+            -v                     Display the version number
+            --whole-archive        Force load of all members in a static library
+            --wrap=<symbol>=<symbol>
+                                   Use wrapper functions for symbol
+            -y <value>             Alias for --trace-symbol
+            -z <option>            Linker option extensions
+```
