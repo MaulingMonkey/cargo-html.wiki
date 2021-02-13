@@ -21,15 +21,32 @@
 
 # References
 
+* [Rust 🦀 and WebAssembly 🕸](https://rustwasm.github.io/docs/book/)
 * [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen)
     * [asyncify](https://kripken.github.io/blog/wasm/2019/07/16/asyncify.html)
 * [cargo-wasi/wasm-opt](https://bytecodealliance.github.io/cargo-wasi/wasm-opt.html)
 * [rustwasm/boook/game-of-life/code-size](https://rustwasm.github.io/book/game-of-life/code-size.html)
 * [(rustwasm) Memory Model in WebAssembly](https://sendilkumarn.com/blog/rustwasm-memory-model/)
+* [rustwasm/team#81](https://github.com/rustwasm/team/issues/81) What should the memory layout look like for wasm modules?
+* [Multithreading Rust and Wasm](https://rustwasm.github.io/2018/10/24/multithreading-rust-and-wasm.html)
 
 Other projects / semi-unrelated:
 
 * [assemblyscript.org/memory](https://www.assemblyscript.org/memory.html#importing-memory)
+
+# Memory Models
+
+### LLD Default
+
+* static data
+* small stack (growing down)
+* heap daa
+
+### Rust Default?
+
+* 1 MiB main thread stack (growing down)
+* static data
+* heap data (growing up)
 
 # Command line options for `wasm-ld`
 
