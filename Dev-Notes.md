@@ -18,6 +18,13 @@
 * `__data_end`
 * `__heap_base` (could this be modified at runtime before calling into wasm?)
 
+# References
+
+* [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen)
+    * [asyncify](https://kripken.github.io/blog/wasm/2019/07/16/asyncify.html)
+* [cargo-wasi/wasm-opt](https://bytecodealliance.github.io/cargo-wasi/wasm-opt.html)
+* [rustwasm/boook/game-of-life/code-size](https://rustwasm.github.io/book/game-of-life/code-size.html)
+
 # Command line options for `wasm-ld`
 
 * `--global-base=<value>` is of particular note for memory model (ab)use
