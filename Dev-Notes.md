@@ -21,6 +21,7 @@
 
 # References
 
+* [wasmtime's js-polyfill/wasi.js](https://github.com/bytecodealliance/wasmtime/blob/polyfill/wasmtime-wasi/js-polyfill/wasi.js)
 * [Rust 🦀 and WebAssembly 🕸](https://rustwasm.github.io/docs/book/)
 * [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen)
     * [asyncify](https://kripken.github.io/blog/wasm/2019/07/16/asyncify.html)
