@@ -14,6 +14,28 @@ cargo-web = true # use `cargo web` for bins/examples, even if they have no `stdw
 wasm-pack = true # use `wasm-pack` for cdylibs, even if they have no `wasm-bindgen` dependency.
 ```
 
+### WASI settings (not yet implemented)
+
+```toml
+[package.metadata.html.wasi]
+stdin            = "#cargo-html-console"
+stdout           = "#cargo-html-console"
+stderr           = "#cargo-html-console"
+random           = "nondeterministic"
+clock            = "nondeterministic"
+sleep            = "async"
+signals          = "enabled"
+```
+
+### Environment settings (not yet implemented)
+
+```toml
+[package.metadata.html.env]
+"key1"           = "value1"
+"key2"           = "value2"
+"key3"           = "${env:key3}" # or another placeholder option?
+```
+
 ### Filesystem settings (not yet implemented)
 
 ```toml
