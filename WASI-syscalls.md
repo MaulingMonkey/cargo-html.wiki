@@ -13,25 +13,25 @@
 | [`fd_fdstat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_get)                        | ❌
 | [`fd_fdstat_set_flags`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_flags)            | ❌
 | [`fd_fdstat_set_rights`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_rights)          | ❌
-| [`fd_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_get)                    | ✅
+| [`fd_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_get)                    | ✔️ no permissions or rights checks
 | [`fd_filestat_set_size`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_size)          | ❌
 | [`fd_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_times)        | ❌
 | [`fd_pread`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_pread)                                  | ❌
 | [`fd_prestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_get)                      | ✅
 | [`fd_prestat_dir_name`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_dir_name)            | ✅
 | [`fd_pwrite`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_pwrite)                                | ❌
-| [`fd_read`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_read)                                    | ✅
+| [`fd_read`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_read)                                    | ✔️ no permissions or rights checks, no nonblocking I/O
 | [`fd_readdir`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_readdir)                              | ❌
 | [`fd_renumber`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_renumber)                            | ❌
 | [`fd_seek`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_seek)                                    | ❌
 | [`fd_sync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_sync)                                    | ❌
 | [`fd_tell`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_tell)                                    | ❌
-| [`fd_write`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_write)                                  | ✅
+| [`fd_write`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_write)                                  | ✔️ no permissions or rights checks, no nonblocking I/O
 | [`path_create_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_create_directory)        | ✅
 | [`path_filestats_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestats_get)              | ❌
 | [`path_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_set_times)    | ❌
 | [`path_link`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_link)                                | ❌
-| [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✅
+| [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✔️ no permissions or rights checks
 | [`path_readlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_readlink)                        | ❌
 | [`path_remove_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_remove_directory)        | ❌
 | [`path_rename`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_rename)                            | ❌
