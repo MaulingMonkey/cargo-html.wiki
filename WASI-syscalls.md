@@ -45,3 +45,9 @@
 | [`sock_recv`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_recv)                                | ❌
 | [`sock_send`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_send)                                | ❌
 | [`sock_shutdown`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_shutdown)                        | ❌
+
+| ?     | Legend    |
+| ----- | --------- |
+| ✅    | Complete
+| ✔️    | Partial
+| ❌    | NYI
