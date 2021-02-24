@@ -40,7 +40,6 @@ signals          = "enabled"
 
 ```toml
 [package.metadata.html.filesystem]
-"."              = "/home/username" # set the initial current working directory
 "/"              = "readonly"
 "/temp"          = "temporary"
 "/home/username" = "localstorage:prefix"
