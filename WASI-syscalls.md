@@ -8,7 +8,7 @@
 | [`environ_sizes_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#environ_sizes_get)                | ✅
 | [`clock_res_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_res_get)                        | ❌❌❌ trapping placeholder
 | [`clock_time_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_time_get)                      | ❌❌❌ trapping placeholder
-| [`fd_advise`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_advise)                                | ❌ basic syscall
+| [`fd_advise`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_advise)                                | ✅
 | [`fd_allocate`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_allocate)                            | ❌ basic syscall
 | [`fd_close`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_close)                                  | ✅
 | [`fd_datasync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_datasync)                            | ✔️ basic deserialization, no implementations
