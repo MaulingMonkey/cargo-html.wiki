@@ -13,7 +13,7 @@
 | [`fd_close`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_close)                                  | ✅
 | [`fd_datasync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_datasync)                            | ✔️ basic deserialization, no implementations
 | [`fd_fdstat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_get)                        | ✅
-| [`fd_fdstat_set_flags`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_flags)            | ❌ basic syscall
+| [`fd_fdstat_set_flags`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_flags)            | ✅
 | [`fd_fdstat_set_rights`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_rights)          | ✅
 | [`fd_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_get)                    | ✅
 | [`fd_filestat_set_size`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_size)          | ❌ basic syscall
