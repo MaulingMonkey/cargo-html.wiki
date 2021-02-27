@@ -23,7 +23,7 @@
 | [`fd_prestat_dir_name`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_dir_name)            | ✅
 | [`fd_pwrite`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_pwrite)                                | ✅
 | [`fd_read`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_read)                                    | ✅
-| [`fd_readdir`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_readdir)                              | ❌ basic syscall
+| [`fd_readdir`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_readdir)                              | ✅
 | [`fd_renumber`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_renumber)                            | ✅
 | [`fd_seek`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_seek)                                    | ✅
 | [`fd_sync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_sync)                                    | ❌ basic syscall
