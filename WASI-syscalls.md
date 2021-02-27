@@ -16,8 +16,8 @@
 | [`fd_fdstat_set_flags`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_flags)            | ✅
 | [`fd_fdstat_set_rights`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_rights)          | ✅
 | [`fd_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_get)                    | ✅
-| [`fd_filestat_set_size`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_size)          | ❌ basic syscall
-| [`fd_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_times)        | ❌ basic syscall
+| [`fd_filestat_set_size`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_size)          | ✅
+| [`fd_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_times)        | ✔️ stub `fs.now()`
 | [`fd_pread`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_pread)                                  | ✅
 | [`fd_prestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_get)                      | ✅
 | [`fd_prestat_dir_name`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_dir_name)            | ✅
