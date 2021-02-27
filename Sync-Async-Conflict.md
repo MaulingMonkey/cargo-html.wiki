@@ -1,4 +1,4 @@
-JavaScript `Promise`s may wish to call back into Rust code via closures while said Rust code is paused on blocking I/O via asyncifiers.  This causes issues.  There are a few solutions:
+JavaScript `Promise`s may wish to call back into Rust code via closures while said Rust code is paused on blocking I/O via asyncifier.  This causes issues.  There are a few solutions:
 
 ### signal handlers
 
