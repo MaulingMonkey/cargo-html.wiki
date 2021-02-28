@@ -6,8 +6,8 @@
 | [`args_sizes_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#args_sizes_get)                      | ✅
 | [`environ_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#environ_get)                            | ✅
 | [`environ_sizes_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#environ_sizes_get)                | ✅
-| [`clock_res_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_res_get)                        | ❌❌❌ trapping placeholder
-| [`clock_time_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_time_get)                      | ❌❌❌ trapping placeholder
+| [`clock_res_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_res_get)                        | ✔️ assumes 1ms precision, basic `Date` clocks, no process/thread time clocks.
+| [`clock_time_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#clock_time_get)                      | ✔️ assumes 1ms precision, basic `Date` clocks, no process/thread time clocks.
 | [`fd_advise`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_advise)                                | ✅
 | [`fd_allocate`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_allocate)                            | ✔️ files pre-allocate memory
 | [`fd_close`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_close)                                  | ✅
