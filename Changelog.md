@@ -1,0 +1,28 @@
+# 0.2.x Series
+
+### Breaking Changes
+
+*   HTML is now generated to `target/cargo-html/{debug,release}/*.html` instead of `target/wasm32-{wasi,unknown-unknown}/{debug,release}/*.html`
+
+### New Features
+
+*   Virtual FileSystem
+*   Most WASI syscalls implemented
+*   Package manifest metadata driven build config
+
+| version   | overview  |
+| --------- | --------- |
+| `0.2.0`   | Virtual filesystem, args/env/clock syscalls, console colors, metadata driven config
+
+
+
+# 0.1.x Series
+
+| version   | overview  |
+| --------- | --------- |
+| `0.1.5`   | subcommands, more metadata support, bypass wasm-pack, `cargo web` support
+| `0.1.4`   | minigames example, fixed FireFox (removed webworkers, added asyncify)
+| `0.1.3`   | buffered `stdin`, remove unused console from wasm-pack template
+| `0.1.2`   | typescript, metadata, `wasm-pack` support, syscalls: sleep, random
+| `0.1.1`   | `stdin` reads
+| `0.1.0`   | Basic proof of concept
