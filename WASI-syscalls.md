@@ -17,7 +17,7 @@
 | [`fd_fdstat_set_rights`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_rights)          | ✅
 | [`fd_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_get)                    | ✅
 | [`fd_filestat_set_size`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_size)          | ✅
-| [`fd_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_times)        | ✔️ stub `fs.now()`
+| [`fd_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_filestat_set_times)        | ⚠️ stubs: no filesystem "now" time
 | [`fd_pread`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_pread)                                  | ✅
 | [`fd_prestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_get)                      | ✅
 | [`fd_prestat_dir_name`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_prestat_dir_name)            | ✅
@@ -35,21 +35,22 @@
 | [`path_link`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_link)                                | ❌ basic syscall
 | [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✅
 | [`path_readlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_readlink)                        | ❌ basic syscall
-| [`path_remove_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_remove_directory)        | ❌ basic syscall
+| [`path_remove_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_remove_directory)        | ✅
 | [`path_rename`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_rename)                            | ❌ basic syscall
 | [`path_symlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_symlink)                          | ❌ basic syscall
-| [`path_unlink_file`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_unlink_file)                  | ❌ basic syscall
+| [`path_unlink_file`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_unlink_file)                  | ✅
 | [`poll_oneoff`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#poll_oneoff)                            | ⚠️ sleep only, no I/O
 | [`proc_exit`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#proc_exit)                                | ✅
 | [`proc_raise`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#proc_raise)                              | ✅
 | [`sched_yield`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sched_yield)                            | ✅
 | [`random_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#random_get)                              | ✅
-| [`sock_recv`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_recv)                                | ✔️ basic syscall, but no socket handle implementations
-| [`sock_send`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_send)                                | ✔️ basic syscall, but no socket handle implementations
-| [`sock_shutdown`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_shutdown)                        | ✔️ basic syscall, but no socket handle implementations
+| [`sock_recv`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_recv)                                | ✔️ basic syscall, but no socket implementations
+| [`sock_send`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_send)                                | ✔️ basic syscall, but no socket implementations
+| [`sock_shutdown`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#sock_shutdown)                        | ✔️ basic syscall, but no socket implementations
 
 | ?     | Legend    |
 | ----- | --------- |
 | ✅    | Complete
-| ✔️    | Partial
+| ✔️    | Partial but sane
+| ⚠️    | Partial and less sane
 | ❌    | NYI
