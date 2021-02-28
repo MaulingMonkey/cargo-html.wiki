@@ -13,6 +13,7 @@
 * [compiler/rustc_target/src/spec/wasm32_base.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/compiler/rustc_target/src/spec/wasm32_base.rs)
 * [compiler/rustc_codegen_ssa/src/back/linker.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/compiler/rustc_codegen_ssa/src/back/linker.rs)
 * [library/std/src/sys/wasm/alloc.rs](https://github.com/rust-lang/rust/blob/3f5aee2d5241139d808f4fdece0026603489afd1/library/std/src/sys/wasm/alloc.rs)
+* rust-lang/rust/[src/ci/docker/host-x86_64/dist-various-2/build-wasi-toolchain.sh](https://github.com/rust-lang/rust/blob/019610754363d1d92a8d0f364d2c0909d6f53dfd/src/ci/docker/host-x86_64/dist-various-2/build-wasi-toolchain.sh)
 
 # WASM exports of note
 
