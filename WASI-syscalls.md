@@ -36,7 +36,7 @@
 | [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✅
 | [`path_readlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_readlink)                        | ❌ basic syscall
 | [`path_remove_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_remove_directory)        | ✅
-| [`path_rename`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_rename)                            | ❌ basic syscall
+| [`path_rename`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_rename)                            | ✅
 | [`path_symlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_symlink)                          | ❌ basic syscall
 | [`path_unlink_file`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_unlink_file)                  | ✅
 | [`poll_oneoff`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#poll_oneoff)                            | ⚠️ sleep only, no I/O
