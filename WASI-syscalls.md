@@ -1,4 +1,4 @@
-**NOTE WELL:**  This is currently for the 0.2 branch, not master
+**NOTE WELL:**  This is currently for master branch, and may not be fully published to crates.io yet.
 
 | `wasi_snapshot_preview1`                                                                                                      | state     |
 | ----------------------------------------------------------------------------------------------------------------------------- | --------- |
