@@ -31,7 +31,7 @@
 | [`fd_write`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_write)                                  | ✅
 | [`path_create_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_create_directory)        | ✅
 | [`path_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_get)                | ✔️ awkward dir impl might not check perms right?
-| [`path_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_set_times)    | ❌ basic syscall
+| [`path_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_set_times)    | ✔️ awkward dir impl might not check perms right?
 | [`path_link`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_link)                                | ❌ basic syscall
 | [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✅
 | [`path_readlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_readlink)                        | ❌ basic syscall
