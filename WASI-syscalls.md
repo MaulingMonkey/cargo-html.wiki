@@ -11,7 +11,7 @@
 | [`fd_advise`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_advise)                                | ✅
 | [`fd_allocate`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_allocate)                            | ✔️ files pre-allocate memory
 | [`fd_close`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_close)                                  | ✅
-| [`fd_datasync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_datasync)                            | ✔️ basic deserialization, no implementations
+| [`fd_datasync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_datasync)                            | ✔️ stubs: no filesystem persistence
 | [`fd_fdstat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_get)                        | ✅
 | [`fd_fdstat_set_flags`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_flags)            | ✅
 | [`fd_fdstat_set_rights`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_fdstat_set_rights)          | ✅
@@ -26,7 +26,7 @@
 | [`fd_readdir`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_readdir)                              | ✅
 | [`fd_renumber`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_renumber)                            | ✅
 | [`fd_seek`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_seek)                                    | ✅
-| [`fd_sync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_sync)                                    | ❌ basic syscall
+| [`fd_sync`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_sync)                                    | ✔️ stubs: no filesystem persistence
 | [`fd_tell`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_tell)                                    | ✅
 | [`fd_write`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#fd_write)                                  | ✅
 | [`path_create_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_create_directory)        | ✅
