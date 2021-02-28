@@ -1,3 +1,0 @@
-* Need to ensure [`__wasilibc_ensure_environ`](https://git.elasticaud.io/cary/wasi-libc/blob/718dcbb50e8afb3dfb14b073cd6c8cf82dd1c691/libc-bottom-half/sources/__wasilibc_initialize_environ.c#L17) gets called?
-* [PR](https://git.elasticaud.io/cary/wasi-libc/-/commit/9efc2f428358564fe64c374d762d0bfce1d92507)
-* rust-lang/rust/[src/ci/docker/host-x86_64/dist-various-2/build-wasi-toolchain.sh](https://github.com/rust-lang/rust/blob/019610754363d1d92a8d0f364d2c0909d6f53dfd/src/ci/docker/host-x86_64/dist-various-2/build-wasi-toolchain.sh)
