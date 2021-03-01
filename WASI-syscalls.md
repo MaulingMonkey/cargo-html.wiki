@@ -32,7 +32,7 @@
 | [`path_create_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_create_directory)        | ✅
 | [`path_filestat_get`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_get)                | ✅ awkward dir impl
 | [`path_filestat_set_times`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_filestat_set_times)    | ✅ awkward dir impl
-| [`path_link`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_link)                                | ❌ basic syscall
+| [`path_link`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_link)                                | ✅
 | [`path_open`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_open)                                | ✅
 | [`path_readlink`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_readlink)                        | ❌ basic syscall
 | [`path_remove_directory`](https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#path_remove_directory)        | ✅
