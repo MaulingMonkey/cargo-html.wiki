@@ -18,7 +18,7 @@ package.metadata.html = false # ignore this package, don't build any of its bins
 
 
 
-# WASI settings (✔️ `master`, ❌ crates.io)
+# WASI settings (✔️ `master`, ✔️ crates.io)
 
 ```toml
 [package.metadata.html.wasi]
