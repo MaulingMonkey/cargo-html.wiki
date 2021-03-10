@@ -18,7 +18,28 @@ package.metadata.html = false # ignore this package, don't build any of its bins
 
 
 
+# HTML Templates (✔️ `master`, ⚠️ crates.io)
+
+It's possible to customize the generated/wrapping HTML.
+
+```toml
+[package.metadata.html]
+template = "basic"          # use https://github.com/MaulingMonkey/cargo-html/blob/master/template/html/basic.html
+template = "console"        # use https://github.com/MaulingMonkey/cargo-html/blob/master/template/html/console.html
+template = "some/file.html" # use a custom template (relative to this Cargo.toml, must end in ".html")
+```
+
+The exact placeholders are not 100% stabilized yet.  Currently they include:
+
+* `{TARGET_NAME}` - replaced with e.g. `cargo-html`, `my-rust-bin`, etc. (extensionless)
+* `{CONFIG}` - replaced with e.g. `debug` or `release`
+* `<!-- STYLES -->` - replaced with a `<style>...</style>` tag supporting `cargo html`'s generated JavaScript
+* `<!-- SCRIPTS -->` - replaced with a `<script>...</script>` tag containing `cargo html`'s generated JavaScript
+
+
 # WASI settings (✔️ `master`, ✔️ crates.io)
+
+Many/most/all of these settings only really apply to builds targeting WASI.
 
 ```toml
 [package.metadata.html.wasi]
