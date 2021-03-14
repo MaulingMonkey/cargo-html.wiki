@@ -8,6 +8,7 @@
 [package.metadata.html]
 cargo-web = true # use `cargo web` for bins/examples, even if they have no `stdweb` dependency.
 wasm-pack = true # use `wasm-pack` for cdylibs, even if they have no `wasm-bindgen` dependency.
+asyncify = false # don't asyncify `wasm32-wasi` binaries
 ```
 
 Or have `cargo html` ignore a package outright:
