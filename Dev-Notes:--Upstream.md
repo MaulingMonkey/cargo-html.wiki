@@ -1,6 +1,7 @@
 | Repository | Description |
 | ---------- | ----------- |
 | <https://github.com/WebAssembly/WASI>      | WASI syscalls standard
+| <https://github.com/WebAssembly/wasi-filesystem> | WASI filesystem syscalls standard (future)
 | <https://github.com/bytecodealliance/wasi> | WASI ABI reference
 | &nbsp;
 | <https://github.com/rustwasm/wasm-bindgen> | JS binding generation
