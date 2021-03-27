@@ -3,6 +3,7 @@
 | <https://github.com/WebAssembly/WASI>      | WASI syscalls standard
 | <https://github.com/WebAssembly/wasi-filesystem> | WASI filesystem syscalls standard (future)
 | <https://github.com/bytecodealliance/wasi> | WASI ABI reference
+| <https://github.com/WebAssembly/wasi-libc> | WASI libc (embedded by rust)
 | &nbsp;
 | <https://github.com/rustwasm/wasm-bindgen> | JS binding generation
 | <https://github.com/rustwasm/wasm-pack>    | `cdylib` JS binding support
