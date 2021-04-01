@@ -4,8 +4,8 @@
 # have Python 3.6+ installed and in path
 git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk
-emsdk install  1.39.20  # emscripten LLVM and rustc LLVM must "match": https://github.com/emscripten-core/emscripten/issues/12551
-emsdk activate 1.39.20
+emsdk install  1.39.20  # emscripten LLVM and rustc LLVM must "match"
+emsdk activate 1.39.20  # https://github.com/emscripten-core/emscripten/issues/12551
 ```
 
 # hello world imports/exports when compiled as wasm32-unknown-emscripten, after wasm-opt, without asyncify
