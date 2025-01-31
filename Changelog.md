@@ -12,6 +12,7 @@
 
 | version   | overview  |
 | --------- | --------- |
+| `0.2.1`   | Path sanitization, experimental xterm.js support, console styling, bump wasm-opt dependency from 99 → 100, html template support, manifest env vars
 | `0.2.0`   | Virtual filesystem, args/env/clock syscalls, console colors, metadata driven config
 
 
