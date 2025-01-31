@@ -12,6 +12,7 @@
 
 | version   | overview  |
 | --------- | --------- |
+| [`0.2.2`](https://github.com/MaulingMonkey/cargo-html/compare/v0.2.1...master)?  | Optimize rebuilds, better !async support, pre-seed wasi filesystem, style fixes, wasm-opt → binaryen, `wasm32-wasip1` support
 | [`0.2.1`](https://github.com/MaulingMonkey/cargo-html/compare/v0.2.0...v0.2.1)   | Path sanitization, experimental xterm.js support, console styling, bump wasm-opt dependency from 99 → 100, html template support, manifest env vars
 | [`0.2.0`](https://github.com/MaulingMonkey/cargo-html/compare/v0.1.5...v0.2.0)   | Virtual filesystem, args/env/clock syscalls, console colors, metadata driven config
 
